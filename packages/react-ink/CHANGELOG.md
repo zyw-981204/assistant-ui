@@ -1,5 +1,16 @@
 # @assistant-ui/react-ink
 
+## 0.0.61
+
+### Patch Changes
+
+- [#11710](https://github.com/assistant-ui/assistant-ui/pull/11710) [`9480d03`](https://github.com/assistant-ui/assistant-ui/commit/9480d035454f1568ec11e9230e03ee71b9439561) - keep the first character typed as a text input gains focus and avoid requesting raw mode on piped input. ([@rupic-app](https://github.com/apps/rupic-app))
+
+- [#11663](https://github.com/assistant-ui/assistant-ui/pull/11663) [`994b48f`](https://github.com/assistant-ui/assistant-ui/commit/994b48fabfc218248d9bd6659eb87ce1d6e5c470) - route Enter and Space to the newly focused Pressable without submitting or editing the previous input. render actions without requesting raw mode on piped stdin. ([@gentil93](https://github.com/gentil93))
+- Updated dependencies [[`8e8aedc`](https://github.com/assistant-ui/assistant-ui/commit/8e8aedc2aa40462ed8af2b0b721b70d07315df52), [`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e), [`027cf59`](https://github.com/assistant-ui/assistant-ui/commit/027cf59049f6efb857f1b8bd4852e4b3289a85f3), [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44), [`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544), [`5d0236c`](https://github.com/assistant-ui/assistant-ui/commit/5d0236ca038dd8c39627402c454fa4840fd52f81), [`8660590`](https://github.com/assistant-ui/assistant-ui/commit/86605908e2cae7e2f6552904b3fe3dc7e4508d91)]:
+  - assistant-cloud@0.3.5
+  - @assistant-ui/core@0.3.48
+
 ## 0.0.60
 
 ### Patch Changes

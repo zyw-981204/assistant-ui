@@ -1,5 +1,14 @@
 # @assistant-ui/react-langgraph
 
+## 0.14.48
+
+### Patch Changes
+
+- [#11632](https://github.com/assistant-ui/assistant-ui/pull/11632) [`08c4371`](https://github.com/assistant-ui/assistant-ui/commit/08c4371e6602138d910227854bef2268eb11976d) - apply message removals in snapshots and history reloads without carrying old metadata or streamed tool arguments into a reused message ID. ([@embrace897](https://github.com/embrace897))
+- Updated dependencies [[`8e8aedc`](https://github.com/assistant-ui/assistant-ui/commit/8e8aedc2aa40462ed8af2b0b721b70d07315df52), [`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e), [`027cf59`](https://github.com/assistant-ui/assistant-ui/commit/027cf59049f6efb857f1b8bd4852e4b3289a85f3), [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44), [`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544), [`5d0236c`](https://github.com/assistant-ui/assistant-ui/commit/5d0236ca038dd8c39627402c454fa4840fd52f81), [`8660590`](https://github.com/assistant-ui/assistant-ui/commit/86605908e2cae7e2f6552904b3fe3dc7e4508d91)]:
+  - assistant-cloud@0.3.5
+  - @assistant-ui/core@0.3.48
+
 ## 0.14.47
 
 ### Patch Changes

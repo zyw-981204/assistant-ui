@@ -1,5 +1,13 @@
 # @assistant-ui/generative-ui
 
+## 0.0.21
+
+### Patch Changes
+
+- [#11703](https://github.com/assistant-ui/assistant-ui/pull/11703) [`054e434`](https://github.com/assistant-ui/assistant-ui/commit/054e43446ddaebd7a40727f94e4c534278303501) - avoid splitting surrogate pairs when shortening chart labels, table labels and accessible names for native table rows. ([@egg119](https://github.com/egg119))
+- Updated dependencies [[`054e434`](https://github.com/assistant-ui/assistant-ui/commit/054e43446ddaebd7a40727f94e4c534278303501)]:
+  - generative-frame@0.0.18
+
 ## 0.0.20
 
 ### Patch Changes

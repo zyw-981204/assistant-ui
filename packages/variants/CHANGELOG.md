@@ -1,5 +1,15 @@
 # @assistant-ui/variants
 
+## 0.0.8
+
+### Patch Changes
+
+- [#11720](https://github.com/assistant-ui/assistant-ui/pull/11720) [`33af6a8`](https://github.com/assistant-ui/assistant-ui/commit/33af6a8b459650db18c721b9f2036b8733f9d764) - recognize groups after escaped backticks in MDX and keep notes out of inline code examples. ([@jimmyallinai](https://github.com/jimmyallinai))
+
+- [#11707](https://github.com/assistant-ui/assistant-ui/pull/11707) [`7706e0c`](https://github.com/assistant-ui/assistant-ui/commit/7706e0c465d6c845ac8bce7935fdddf3c0c7e957) - keep sample tags inside MDX code fences out of variant scans and note edits. ([@jimmyallinai](https://github.com/jimmyallinai))
+
+- [#11712](https://github.com/assistant-ui/assistant-ui/pull/11712) [`ad60aae`](https://github.com/assistant-ui/assistant-ui/commit/ad60aae7ab0a1715490ab74eed301b18c0c07d5b) - attribute notes to their enclosing variant or group and prevent conflicting note IDs from overwriting or deleting another marker. ([@jimmyallinai](https://github.com/jimmyallinai))
+
 ## 0.0.7
 
 ### Patch Changes

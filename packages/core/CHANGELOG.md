@@ -1,5 +1,17 @@
 # @assistant-ui/core
 
+## 0.3.48
+
+### Patch Changes
+
+- [#11647](https://github.com/assistant-ui/assistant-ui/pull/11647) [`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544) - Release initial render state in `ComposerClient`'s `queueItem` accessor across subsequent renders so prior queued-message snapshots are not kept in memory while the composer is mounted. ([@clean99](https://github.com/clean99))
+
+- [#11725](https://github.com/assistant-ui/assistant-ui/pull/11725) [`5d0236c`](https://github.com/assistant-ui/assistant-ui/commit/5d0236ca038dd8c39627402c454fa4840fd52f81) - fix: keep unchanged messages when `fromBranchableArray` runs again, so a streamed reply no longer re-renders the whole chat ([@Yonom](https://github.com/Yonom))
+
+- [#11726](https://github.com/assistant-ui/assistant-ui/pull/11726) [`8660590`](https://github.com/assistant-ui/assistant-ui/commit/86605908e2cae7e2f6552904b3fe3dc7e4508d91) - fix: keep the last message instead of crashing when `messageRepository` repeats a message id ([@Yonom](https://github.com/Yonom))
+- Updated dependencies [[`8e8aedc`](https://github.com/assistant-ui/assistant-ui/commit/8e8aedc2aa40462ed8af2b0b721b70d07315df52), [`3ca87b4`](https://github.com/assistant-ui/assistant-ui/commit/3ca87b4bacc90d45f69a1a1550aced7999d0ae9e), [`027cf59`](https://github.com/assistant-ui/assistant-ui/commit/027cf59049f6efb857f1b8bd4852e4b3289a85f3), [`1f0e77c`](https://github.com/assistant-ui/assistant-ui/commit/1f0e77cee28dec0a8427fa05724a76b249c05e44)]:
+  - assistant-cloud@0.3.5
+
 ## 0.3.47
 
 ### Patch Changes
